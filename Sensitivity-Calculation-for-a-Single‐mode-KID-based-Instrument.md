@@ -1,3 +1,8 @@
+Note created by Akira Endo
+
+***
+
+
 <img width="580" alt="akirasdiagram" src="https://github.com/user-attachments/assets/40a57b23-8468-4201-a57b-4cb292ed31ce" />
 
 ## Introduction
