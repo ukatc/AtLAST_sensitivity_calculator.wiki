@@ -68,8 +68,8 @@ Personal suggestion (discussion point)
 
 * For a rigorous comparison between the instrument performance and the model, the approximation should not be used. But for the model of a generic sensitivity calculator, I think it is a good compromise between simplicity and accuracy.
 
-## Calculating the photon-noise and GR-noise limited NEP at the KID
-If there is no excess noise (e.g., TLS noise), the NEP ($\mathrm{W\ Hz^{-0.5}}$) of the KID is
+## Calculating the photon-noise and Generation Recombination-noise limited NEP at the KID
+If there is no excess noise (e.g., Two Level System noise), the NEP ($\mathrm{W\ Hz^{-0.5}}$) of the KID is
 
 $$
 NEP_\mathrm{ph} = \sqrt{2P_\mathrm{KID}(hF+P_\mathrm{KID}/\Delta F)+4\Delta_\mathrm{g}P_\mathrm{KID}/\eta_{pb}}
@@ -105,3 +105,10 @@ The $\sqrt{2}$ in the denominator is to account for NEP being defined for 0.5 s 
 Note
 
 * This does not include any losses due to overhead, such as off-source time spent during ON-OFF position switching.
+
+## Notes from Mark Booth
+Many of the parameters here can be related to the parameters we already use.
+* $\eta_\mathrm{pol} = 0.5n_\mathrm{pol}$
+* $\eta_\mathrm{fwd} = \eta_\mathrm{eff}$
+* $\eta_\mathrm{atm} = t_\mathrm{r}$
+* $T_\mathrm{p,atm} = T_\mathrm{sky}$
