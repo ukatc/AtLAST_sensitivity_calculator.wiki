@@ -111,4 +111,4 @@ Many of the parameters here can be related to the parameters we already use.
 * $\eta_\mathrm{pol} = 0.5n_\mathrm{pol}$
 * $\eta_\mathrm{fwd} = \eta_\mathrm{eff}$
 * $\eta_\mathrm{atm} = t_\mathrm{r}$
-* $T_\mathrm{p,atm} = T_\mathrm{sky}$
+* $T_\mathrm{p,atm} = T_\mathrm{atm}$
