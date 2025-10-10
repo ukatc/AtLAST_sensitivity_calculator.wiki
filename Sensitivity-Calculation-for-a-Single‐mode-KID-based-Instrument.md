@@ -72,14 +72,14 @@ Personal suggestion (discussion point)
 If there is no excess noise (e.g., Two Level System noise), the NEP ($\mathrm{W\ Hz^{-0.5}}$) of the KID is
 
 $$
-NEP_\mathrm{ph} = \sqrt{2P_\mathrm{KID}(hF+P_\mathrm{KID}/\Delta F)+4\Delta_\mathrm{g}P_\mathrm{KID}/\eta_{pb}}
+NEP_\mathrm{ph} = \sqrt{2P_\mathrm{KID}hF + P_\mathrm{KID}^2/(\eta_\mathrm{pol}\Delta F)+4\Delta_\mathrm{g}P_\mathrm{KID}/\eta_{pb}}
 $$
 
 Note
 
 * 1st term: Poisson noise
 
-* 2nd term: Bunching (wave) noise
+* 2nd term: Bunching (wave) noise (see https://tifuun.kibe.la/shared/entries/608f7331-cfd1-4ce6-8120-5f03bd42fa58 for an explanation of the presence of the $\eta_\mathrm{pol}$ term)
 
 * 3rd term: quasiparticle recombination noise
 
@@ -94,7 +94,7 @@ Note
   * Ref: BSc Thesis Joris Tiebosch https://joristiebosch.github.io/thesis/
 
 ## Calculating the NEFD
-The NEFD $\mathrm{W\ m^{-2} Hz^{-0.5}\ s^{0.5}}$ is calculated as
+The NEFD $\mathrm{W\ m^{-2} Hz^{-1}\ s^{0.5}}$ is calculated as
 
 $$
 NEFD_\mathrm{ph} = \frac{NEP_\mathrm{ph}}{\sqrt{2}\eta_\mathrm{pol}\eta_\mathrm{chip}\eta_\mathrm{co}\eta_\mathrm{fwd}\eta_\mathrm{atm}\eta_\mathrm{a}A_\mathrm{p}\Delta F}
