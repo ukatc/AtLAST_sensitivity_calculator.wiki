@@ -10,6 +10,16 @@ $T_{atm}=\frac{T_{sky}(\nu,z=0)}{(1-e^{-\tau_0(\nu)})}$
 
 Given the description as a physical temperature, this sounds like it should be independent of frequency. Indeed, in the [TIFUUN sensitivity calculator](https://github.com/tifuun/tifuun-sensitivity/tree/01ad2766e5032f9daec04757232fe0cd1886ab07), $Tp_{atm}$ is simply a constant. Yet using the above method, we do not find $T_{atm}$ to be independent of frequency. Where is the inconsistency? Is there some other difference between the _am_ and _ATM_ codes that's been missed? If $T_{atm}$ is constant, then why does the ALMA memo suggest this method of calculating it rather than just using a constant?
 
+The figure on the left shows our current method with lines for $T_{sky}(\nu,z=0)$, $T_{atm}$ and $T_{sky}(\nu,z=45)$. Clearly $T_{atm}$ here is not the physical temperature. The figure on the right shows how $T_{sky}(\nu,z=45)$ changes if a constant $T_{atm}=273K$. The change is minimal, at least for this zenith (it becomes important for high zenith angles, which we won't be able to observe at anyway).
+
+<img width="500" height="400" alt="Temperatures" src="https://github.com/user-attachments/assets/b17e54a5-8bc8-4ee8-b0aa-33c8f5812b8f" />
+  <img width="500" height="400" alt="Fixed Tatm" src="https://github.com/user-attachments/assets/e8d19fb9-ba2d-4912-b1cb-cb0e59094283" />
+
+
+
+
+
+
 # References
 am code downloaded from: https://zenodo.org/records/13748403 
 
