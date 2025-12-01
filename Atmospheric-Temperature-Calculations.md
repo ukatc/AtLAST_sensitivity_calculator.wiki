@@ -13,8 +13,7 @@ Given the description as a physical temperature, this sounds like it should be i
 The first figure shows our current method with lines for $T_{sky}(\nu,z=0)$, $T_{atm}$ and $T_{sky}(\nu,z=45)$, assuming a H2O profile of 25%. Clearly $T_{atm}$ here is not the physical temperature. The second figure shows how $T_{sky}(\nu,z=45)$ changes if a constant $T_{atm}=273K$. The change is minimal, at least for this zenith (it becomes important for high zenith angles, which we won't be able to observe at anyway).
 
 <img width="500" height="400" alt="Temperatures" src="https://github.com/user-attachments/assets/b17e54a5-8bc8-4ee8-b0aa-33c8f5812b8f" />
-  <img width="500" height="400" alt="Fixed Tatm" src="https://github.com/user-attachments/assets/e8d19fb9-ba2d-4912-b1cb-cb0e59094283" />
-
+  <img width="500" height="400" alt="Fixed Tatm" src="https://github.com/user-attachments/assets/ec756e08-c1ac-435e-964e-fdd970ec62a2" />
 
 
 
