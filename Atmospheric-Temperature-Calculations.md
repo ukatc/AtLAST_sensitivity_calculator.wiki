@@ -15,9 +15,26 @@ The first figure shows our current method with lines for $T_{sky}(\nu,z=0)$, $T_
 <img width="500" height="400" alt="Temperatures" src="https://github.com/user-attachments/assets/b17e54a5-8bc8-4ee8-b0aa-33c8f5812b8f" />
   <img width="500" height="400" alt="Fixed Tatm" src="https://github.com/user-attachments/assets/e8d19fb9-ba2d-4912-b1cb-cb0e59094283" />
 
+Note that this is not just an issue with using the am code. The same issue is present if we use the output of atm in casa, as shown below.
 
+<img width="591" height="456" alt="image" src="https://github.com/user-attachments/assets/8a1162d9-5070-4cfa-a26a-5b1b4555b38d" />
 
+Scott Paine, the author of am, pointed out that the configuration files include $T_{CMB}$ by default, something that we include separately and so are double counting. This does reduce $T_{atm}$ at the short frequencies, but doesn't remove the problem entirely (see below).
 
+<img width="591" height="456" alt="image" src="https://github.com/user-attachments/assets/929323dc-40b6-45a6-bbad-665bc3523eb9" />
+
+He also pointed out that "Eq. 8 in that ALMA memo assumes an isothermal atmosphere, whereas the actual effective temperature is a weighted average that will depend on the vertical optical depth profile of the main absorbing species, typically water vapor but also ozone near the center of strong O3 lines.  For this reason, it’s most accurate to compute the spectral brightness temperature of the sky at different elevations directly from am" Yoko Okada also mentioned that for the CHAI sensitivity calculator, they create tables at different elevations and interpolate. 
+
+Ideally we want to avoid such a change if the difference is minor. In order to test how large the difference is, I create a table at a zenith angle of 45° and compare this $T_{sky}$ first with that found by reading in the $T_{sky}$ at zenith and then using the equations from the ALMA memo to adjust this to 45°; and second if we consider $T_{atm}$ to be constant.
+
+<img width="582" height="448" alt="image" src="https://github.com/user-attachments/assets/db9825fe-9985-4b66-80fb-3031ce149223" />
+
+<img width="582" height="448" alt="image" src="https://github.com/user-attachments/assets/3e8d148b-7b4e-4d8a-be20-9d883f64d752" />
+
+Interestingly, we actually get a closer result if we don't force $T_{atm}$ to be constant. In both cases we can see that the problem is greatest when close to telluric lines and overall the differences are small given that the weather is an assumption anyway.
+
+# Jupyter notebooks
+Jupyter notebooks for testing all this can be found here: https://github.com/astromark/atlast_atmosphere_tests
 
 
 # References
