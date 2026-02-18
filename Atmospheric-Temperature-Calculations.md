@@ -51,7 +51,7 @@ $O(\nu, T) = \frac{1}{\exp(h\nu/kT)-1}$
 
 Equation 5.7 of the _am_ manual appears to indicate note
 
-$T_\mathrm{sys}(\nu)=T_{RJ}(\nu)+T_\mathrm{rx}
+$T_\mathrm{sys}(\nu)=T_{RJ}(\nu)+T_\mathrm{rx}$
 
 Although I don't see an explanation as to why not. It's also unclear why that doesn't include a term for the ambient temperature.
 
