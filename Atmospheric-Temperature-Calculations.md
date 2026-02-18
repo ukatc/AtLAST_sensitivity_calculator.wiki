@@ -49,7 +49,7 @@ where
 
 $O(\nu, T) = \frac{1}{\exp(h\nu/kT)-1}$
 
-Equation 5.7 of the _am_ manual appears to indicate note
+Equation 5.7 of the _am_ manual appears to indicate not
 
 $T_\mathrm{sys}(\nu)=T_{RJ}(\nu)+T_\mathrm{rx}$
 
