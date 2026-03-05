@@ -41,19 +41,13 @@ $T_{RJ} = T_b \left(\frac{h\nu/kT_b}{e^{h\nu/kT_b}-1}\right)$
 
 therefore we should probably just be using this from the start.
 
-One question then is whether we should also be applying this correction to the other noise terms in the heterodyne $T_{sys}$ equation as we do in the MKID case. Thereby resulting in a system temperature of
+One question then is whether we should also be applying this correction to the other noise terms in the heterodyne $T_{sys}$ equation as we do in the MKID case. However, it would not be correct to do this for the receiver temperature, which is defined in terms of a Rayleigh-Jeans brightness temperature (see §5.3.2 of the am manual. Thereby resulting in a system temperature of
 
-$T_\mathrm{sys}(\nu)= \frac{h\nu}{\eta_\mathrm{eff}t_rk}(O(\nu, T_\mathrm{rx})  + (1-\eta_\mathrm{eff})\cdot O(\nu, T_\mathrm{amb})  + \eta_\mathrm{eff}\cdot O(\nu, T_\mathrm{sky})) )$
+$T_\mathrm{sys}(\nu)= \frac{1}{\eta_\mathrm{eff}t_rk}(T_\mathrm{rx}  + h\nu(1-\eta_\mathrm{eff})\cdot O(\nu, T_\mathrm{amb})  + h\nu\eta_\mathrm{eff}\cdot O(\nu, T_\mathrm{sky})) )$
 
 where 
 
 $O(\nu, T) = \frac{1}{\exp(h\nu/kT)-1}$
-
-Equation 5.7 of the _am_ manual appears to indicate not
-
-$T_\mathrm{sys}(\nu)=T_{RJ}(\nu)+T_\mathrm{rx}$
-
-Although I don't see an explanation as to why not. It's also unclear why that doesn't include a term for the ambient temperature.
 
 Finally, note in [Kerr et al. (1997)](https://www.nrao.edu/meetings/isstt/papers/1997/1997101111.pdf) and [Kerr (1999)](https://web.archive.org/web/20031101114848id_/http://alma.nrao.edu:80/memos/html-memos/alma236/memo236.pdf) there is some debate over whether a zero-point fluctuation (of $h\nu/2k$) should also be included in the Planck law correction.
 
