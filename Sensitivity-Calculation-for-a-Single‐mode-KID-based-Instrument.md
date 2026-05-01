@@ -59,7 +59,7 @@ Note
 The power absorbed by the KID is
 
 $$
-P_\mathrm{KID}(F_\mathrm{0}) = \int^{F_\mathrm{max}}{F\mathrm{min}} PSD_\mathrm{KID}(F)\: dF \sim PSD_\mathrm{KID}(F_\mathrm{0})\cdot \Delta F
+P_\mathrm{KID}(F_\mathrm{0}) = \int^{F_\mathrm{max}}_{F\mathrm{min}} PSD_\mathrm{KID}(F)\: dF \sim PSD_\mathrm{KID}(F_\mathrm{0})\cdot \Delta F
 $$
 
 The approximation is for the narrow-band case, where $F_0$ is the center frequency (Hz), $\Delta F$ is the bandwidth (Hz), all efficiency terms $\eta$ can be regarded as constant within the channel band, and out-of-band contribution can be neglected.
