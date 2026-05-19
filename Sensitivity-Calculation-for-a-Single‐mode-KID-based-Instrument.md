@@ -112,3 +112,5 @@ Many of the parameters here can be related to the parameters we already use.
 * $\eta_\mathrm{fwd} = \eta_\mathrm{eff}$
 * $\eta_\mathrm{atm} = t_\mathrm{r}$
 * $T_\mathrm{p,atm} = T_\mathrm{atm}$
+
+Single-mode means single polarisation. For dual polarisation, PKID should be multiplied by 2.
